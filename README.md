@@ -6,7 +6,7 @@ Solutto AI Assistant (`local_aiassistant`) connects Moodle to the Solutto hosted
 
 ## Get started
 
-1. Confirm that your site runs Moodle 4.5 LTS or later and that HTTPS and Moodle cron are working. The 1.10.1 archive was checked on Moodle 4.5.15 and 5.3 with PHP 8.3.
+1. Confirm that your site runs Moodle 4.5 LTS or later and that HTTPS and Moodle cron are working. Upgrade checks for plugin 1.10.2 passed on Moodle 4.5.15 and 5.3 with PHP 8.3.
 2. As a Moodle administrator, back up your site. In **Site administration → Plugins → Install plugins**, upload the plugin ZIP and follow Moodle's prompts.
 3. In **Site administration → Plugins → Local plugins → AI Assistant**, apply the connection profile supplied by Solutto through the agreed secure channel. Enable delegated bootstrap and run the connection check from **Central service connection**.
 4. Configure your organisation's OpenAI or Anthropic account for generative AI through the secure onboarding process. Your AI provider bills generative usage separately.
@@ -26,7 +26,7 @@ Solutto AI Assistant (`local_aiassistant`) conecta Moodle con el servicio alojad
 
 ### Instalación y configuración
 
-1. Comprueba que tu sitio utiliza Moodle 4.5 LTS o posterior y que HTTPS y cron están operativos. El instalador 1.10.1 se comprobó en Moodle 4.5.15 y 5.3 con PHP 8.3.
+1. Comprueba que tu sitio utiliza Moodle 4.5 LTS o posterior y que HTTPS y cron están operativos. Las comprobaciones de actualización del plugin a la versión 1.10.2 se superaron en Moodle 4.5.15 y 5.3 con PHP 8.3.
 2. Con acceso de administración de Moodle, realiza una copia de seguridad. En **Administración del sitio → Plugins → Instalar plugins**, carga el ZIP y sigue las indicaciones de Moodle.
 3. En **Administración del sitio → Plugins → Plugins locales → AI Assistant**, aplica el perfil de conexión que Solutto te facilita por el canal seguro acordado. Activa el bootstrap delegado y comprueba la conexión desde **Conexión del servicio central**.
 4. Configura la cuenta de OpenAI o Anthropic de tu organización mediante el proceso seguro de alta. Tu proveedor de IA factura por separado el consumo generativo.
